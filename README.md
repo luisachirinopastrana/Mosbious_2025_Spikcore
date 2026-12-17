@@ -7,7 +7,7 @@ The Spikcore team has the goal to design a reconfigurable neuromorphic chip, thi
 The proven MOSbius platform demonstrates the possibility to reconfigure the internal components of the chip, thus achieving different applications with the same hardware. For example: 2-stage OTA, sigma-delta converter, ring oscillator, etc. [MOSbius project](https://mosbius.org/0_front_matter/intro.html)
 ## So... where's the proposal of our team ?
 
-the proposal presented at the SSCS 2025 on july 11th can be found [here](https://github.com/RoyceRichmond/Mosbious_2025_spiking4all/blob/main/proposal/%5BChipathon%202025%205th%20Weekly%201_2%20-%20TC%20OSE%2011%20July%202025%5D.pdf)
+the proposal presented at the SSCS 2025 on july 11th can be found [here] luisa (https://github.com/RoyceRichmond/Mosbious_2025_spiking4all/blob/main/proposal/%5BChipathon%202025%205th%20Weekly%201_2%20-%20TC%20OSE%2011%20July%202025%5D.pdf)
 
 The full proposal of the team can be found [here](https://github.com/RoyceRichmond/Mosbious_2025_spiking4all/blob/main/proposal/Chipathon%202025.pdf)
 
